@@ -30,7 +30,7 @@ You’re new in town and your FPV channel has no subscribers. You've got fifty b
     <td width="50%" valign="top"><strong>★☆☆☆☆ Concerned Redditor on /r/fpv</strong><br>“Slop like this does not belong in our community”</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>★★☆☆☆ Chuggy-FPV</strong><br>“This was pre-installed bloatware on my new RadioKing TX-15 MAX. Deleted it.”</td>
+    <td width="50%" valign="top"><strong>★★☆☆☆ Chuggy-FPV</strong><br>“This was pre-installed bloatware on my new RadioMaster TX-15 MAX. Deleted it.”</td>
     <td width="50%" valign="top"><strong>★☆☆☆☆ The FAA</strong><br>“Installing unauthorized software on flight control devices is a Federal crime.”</td>
   </tr>
   <tr>
