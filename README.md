@@ -27,7 +27,7 @@ You’re new in town and your FPV channel has no subscribers. You've got fifty b
 <table>
   <tr>
     <td width="50%" valign="top"><strong>★★★★★ Spider Streamer</strong><br>“The greatest EdgeTX game ever made. I can’t believe this actually runs!”</td>
-    <td width="50%" valign="top"><strong>★★★★★ Tess at Beer Goggles</strong><br>“Next best thing to being an actual FPV pilot.”</td>
+    <td width="50%" valign="top"><strong>★☆☆☆☆ Concerned Redditor on /r/fpv</strong><br>“Slop like this does not belong in our community”</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><strong>★★☆☆☆ Chuggy-FPV</strong><br>“This was pre-installed bloatware on my new RadioKing TX-15 MAX. Deleted it.”</td>
