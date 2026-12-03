@@ -31,10 +31,10 @@ You’re new in town and your FPV channel has no subscribers. You've got fifty b
   </tr>
   <tr>
     <td width="50%" valign="top"><strong>★★☆☆☆ Chuggy-FPV</strong><br>“This was pre-installed bloatware on my new RadioMaster TX-15 MAX. Deleted it.”</td>
-    <td width="50%" valign="top"><strong>★☆☆☆☆ The FAA</strong><br>“Installing unauthorized software on flight control devices is a Federal crime.”</td>
+    <td width="50%" valign="top"><strong>★★★★★ Chase and Mika</strong><br>“Great game, great developer. Mika and I can’t wait to see what’s next!”</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>★★★★★ Chase and Mika</strong><br>“Great game, great developer. Mika and I can’t wait to see what’s next!”</td>
+    <td width="50%" valign="top"><strong>★☆☆☆☆ The FAA</strong><br>“Installing unauthorized software on flight control devices is a Federal crime.”</td>
     <td width="50%" valign="top"><strong>★★★★☆ Gaspard Reverneau</strong><br>“A thoughtful introduction to the amazing world of paid drone work.”</td>
   </tr>
 </table>
