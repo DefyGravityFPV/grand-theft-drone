@@ -1,0 +1,17 @@
+{
+  "ultra-dot": {
+    "repository": "defygravityfpv/ultra-dot",
+    "tag": "v1.0.0",
+    "tree": "39d0be900b2c6085154ef7849f687135e6ab69b6"
+  },
+  "flappy-drone": {
+    "repository": "defygravityfpv/flappy-drone",
+    "tag": "v1.0.0",
+    "tree": "d96114479b2ae4f9d86f833bf52ca7e44f0ea768"
+  },
+  "bad-reflex": {
+    "repository": "defygravityfpv/bad-reflex",
+    "tag": "cabinet-source-v3.2.2",
+    "tree": "f312ec945a014d10914f8bff655383a5f053c0bb"
+  }
+}

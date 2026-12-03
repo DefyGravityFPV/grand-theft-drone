@@ -1,0 +1,42 @@
+name: Contribution check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  package-and-playtest:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: 'LiPo Créateur'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: 'LiPo Créateur'
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check tracked files against repository ignore rules
+        shell: pwsh
+        run: |
+          $ignored = @(git ls-files --cached --ignored --exclude-per-directory=.gitignore)
+          if ($LASTEXITCODE -ne 0) { throw 'Git could not check the tracked files.' }
+          if ($ignored.Count) { throw ('Tracked local outputs: ' + ($ignored -join ', ')) }
+      - name: Check README translation freshness
+        shell: pwsh
+        run: python tools/check-readme-translations.py
+      - name: Build packages and run playtests
+        shell: pwsh
+        run: .\tools\playtest.ps1 -ReleaseArcade -PublishWindows:$false -Python (Get-Command python.exe -CommandType Application).Source

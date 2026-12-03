@@ -1,0 +1,12 @@
+name: Bug report
+description: Tell us what happened in one line.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you do, and what happened?
+      description: Include the game version and your setup if you know them. Attach GTD-support.txt if you have it.
+      placeholder: v0.17.47 | RadioMaster TX-15, EdgeTX 2.12.6 | The map froze after I flipped SC.
+    validations:
+      required: true

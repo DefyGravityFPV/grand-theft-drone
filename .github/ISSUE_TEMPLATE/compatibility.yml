@@ -1,0 +1,39 @@
+name: Compatibility report
+description: Share what worked or where you got stuck on your radio or Windows setup.
+title: "[Compatibility] "
+body:
+  - type: input
+    id: game-version
+    attributes:
+      label: Game version
+      placeholder: v0.10.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did you play?
+      options:
+        - EdgeTX on the radio
+        - EdgeTX Companion
+        - Windows with a keyboard
+        - Windows with an Xbox-compatible controller
+        - Windows with a USB joystick radio
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Radio or controller model and firmware or OS version
+      description: For Companion, include the simulated radio model and Companion version.
+      placeholder: RadioMaster TX16S MK3, EdgeTX 2.12.5
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you try, and what happened?
+      description: Successful tests are welcome. Mention boot, menus, controls, flight, or save and reload as applicable. For failures, describe the last working step and attach GTD-support.txt. Keep raw logs, saves, and signing keys private.
+      placeholder: The game opened and the menus worked. I took off with SD, flew the lesson, and loaded my save after restarting.
+    validations:
+      required: true
